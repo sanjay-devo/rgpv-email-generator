@@ -5,6 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#fcfcfc">
 <title>RGPV Student Email Generator</title>
+<link rel="icon" type="image/webp" href="https://indiacybercafe.com/wp-content/uploads/2026/12/rgpv-email-generator-icon.webp">
+<link rel="shortcut icon" href="https://indiacybercafe.com/wp-content/uploads/2026/12/rgpv-email-generator-icon.webp">
+<link rel="apple-touch-icon" href="https://indiacybercafe.com/wp-content/uploads/2026/12/rgpv-email-generator-icon.webp">
+<meta property="og:image" content="https://indiacybercafe.com/wp-content/uploads/2026/12/rgpv-email-generator-icon.webp">
+<meta name="twitter:image" content="https://indiacybercafe.com/wp-content/uploads/2026/12/rgpv-email-generator-icon.webp">
 <style>
 :root{
   color-scheme:light;
@@ -24,6 +29,7 @@ button,input,select,textarea{font:inherit}
 button{cursor:pointer}
 .topbar{height:56px;position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--canvas) 92%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;padding:0 max(16px,calc((100vw - 900px)/2))}
 .brand{display:flex;align-items:center;gap:10px;font-weight:650;letter-spacing:-.2px}
+.brandlogo{width:32px;height:32px;display:block;object-fit:cover}
 .brandmark{width:30px;height:30px;border-radius:10px;background:var(--ink);color:var(--surface);display:grid;place-items:center;font-weight:750;font-size:14px}
 .iconbtn{width:44px;height:44px;border:1px solid var(--border);border-radius:50%;background:var(--surface);color:var(--ink);display:grid;place-items:center}
 main{max-width:900px;margin:0 auto;padding:34px 16px 64px}
@@ -93,7 +99,7 @@ input::placeholder,textarea::placeholder{color:var(--muted);opacity:.8}
 </head>
 <body>
 <header class="topbar">
-  <div class="brand"><span class="brandmark">R</span><span>RGPV Email Generator</span></div>
+  <div class="brand"><img class="brandlogo" src="https://indiacybercafe.com/wp-content/uploads/2026/12/rgpv-email-generator-icon.webp" alt="RGPV Email Generator" width="32" height="32"><span>RGPV Email Generator</span></div>
   <button class="iconbtn" id="themeBtn" type="button" aria-label="Switch theme" title="Switch theme">◐</button>
 </header>
 <main>
